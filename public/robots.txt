@@ -1,0 +1,35 @@
+User-agent: *
+Allow: /
+
+# ── Disallow authenticated / operational app-shell routes ─────────────────────
+Disallow: /app/auth
+Disallow: /app/auth/callback
+Disallow: /app/wallet
+Disallow: /app/notifications
+Disallow: /app/settings
+Disallow: /app/moderation
+Disallow: /app/live-trip
+Disallow: /app/execution-os
+Disallow: /app/analytics
+
+# ── Block legacy redirect aliases (301 anyway, but save crawl budget) ─────────
+Disallow: /auth
+Disallow: /dashboard
+Disallow: /home
+Disallow: /post-ride
+Disallow: /booking-requests
+Disallow: /awasel/send
+Disallow: /awasel/track
+Disallow: /payments
+Disallow: /legal/privacy
+Disallow: /legal/terms
+
+# ── Block common scanner paths ─────────────────────────────────────────────────
+Disallow: /.env
+Disallow: /.git/
+Disallow: /node_modules/
+Disallow: /src/
+
+Crawl-delay: 2
+
+Sitemap: https://wasel14.online/sitemap.xml
